@@ -16,7 +16,7 @@ Archived learning material. Not a complete authentication system and not activel
 
 ## Author
 
-**Rajashekar Nerella** — Data Engineer, Quadrant Technologies, Hyderabad
+**Rajashekar Nerella** — Data Engineer, Hyderabad
 
 - Portfolio: https://rajashekar-582.github.io/nerella/
 - LinkedIn: https://www.linkedin.com/in/nerellarajashekar/
